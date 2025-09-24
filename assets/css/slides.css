@@ -1,0 +1,212 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Custom Slider Styling */
+.custom-slider .slide-container {
+  width: 100%;
+  background: transparent;
+  padding: 20px 20px;
+}
+
+.custom-slider .slide-content {
+  margin: 0 40px;
+}
+
+.custom-slider .card {
+  max-width: 320px; /* Ukuran maksimal kartu */
+  width: calc(33.333% - 20px); /* Tiga kartu per baris */
+  margin: 10px;
+  margin: 10px auto; /* Memusatkan kartu */
+  border-radius: 15px;
+  background: linear-gradient(
+    135deg,
+    #3b2a2a,
+    #5f3c3c
+  ); /* Gradasi hitam coklat */
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25), 0 10px 20px rgba(0, 0, 0, 0.1); /* Bayangan lebih elegan */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-slider .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3), 0 12px 25px rgba(0, 0, 0, 0.2); /* Efek bayangan lebih dalam saat hover */
+}
+
+.custom-slider .image-content,
+.custom-slider .card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 14px;
+}
+
+.custom-slider .image-content {
+  position: relative;
+  row-gap: 5px;
+  padding: 25px 0;
+}
+
+.custom-slider .overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(
+    135deg,
+    #ffffff 90%,
+    #000000 100%,
+    #4f290a 50%,
+    #895515 60%
+  );
+  border-radius: 25px 25px 0 25px;
+}
+
+.custom-slider .overlay::before,
+.custom-slider .overlay::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -40px;
+  height: 40px;
+  width: 40px;
+  background-color: #2f1e1e; /* Warna coklat gelap */
+}
+
+.custom-slider .overlay::before {
+  border-radius: 0 25px 0 0;
+  background-color: #fff;
+}
+
+.custom-slider .overlay::after {
+  border-radius: 25px 0 0 0;
+  background-color: #fff;
+  bottom: -20px;
+}
+
+.custom-slider .card-image {
+  height: 150px;
+  width: 150px;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.custom-slider .card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.custom-slider .name {
+  font-size: 23px;
+  margin-bottom: 0px;
+  font-weight: 200;
+  color: #f2e0c9; /* Warna krem atau coklat muda untuk kontras yang elegan */
+  font-family: "times new roman", sans-serif;
+}
+
+.custom-slider .description {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-bottom: 20px;
+  color: #d1b19d; /* Warna coklat muda atau beige */
+  font-family: "Poppins", sans-serif;
+}
+
+.custom-slider .button {
+  background-color: #3b2a2a; /* Warna coklat gelap */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  transition: background-color 0.3s ease;
+  z-index: 10; /* Nilai z-index yang lebih tinggi */
+  position: relative; /* Untuk mengaktifkan z-index */
+  margin-top: -10px;
+}
+
+.custom-slider .button:hover {
+  background: #5f3c3c; /* Warna coklat sedikit lebih terang saat hover */
+}
+
+.custom-slider .swiper-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 0; /* Pastikan tidak ada padding tambahan */
+  margin: 0; /* Pastikan tidak ada margin tambahan */
+}
+
+.custom-slider .swiper-slide {
+  flex-shrink: 0;
+  margin: 0;
+  height: auto;
+}
+
+/* Media Query untuk Mobile */
+@media (max-width: 767px) {
+  .custom-slider .card {
+    width: calc(100% - 20px); /* Full width with padding */
+  }
+  .custom-slider .card-image {
+    height: 100px;
+    width: 100px;
+  }
+  .custom-slider .name {
+    font-size: 16px;
+  }
+  .custom-slider .description {
+    font-size: 12px;
+  }
+  .custom-slider .button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}
+
+/* Media Query untuk layar ukuran sedang (tablet) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .custom-slider .card {
+    width: calc(50% - 20px); /* Dua kartu per baris di layar tablet */
+    margin: 10px;
+  }
+  .custom-slider .card-image {
+    height: 150px;
+    width: 150px;
+  }
+  .custom-slider .button {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+}
+
+/* Media Query untuk layar besar (desktop) */
+@media (min-width: 1024px) {
+  .custom-slider .card {
+    width: calc(35% - 25px);
+    margin: 5px;
+  }
+  .custom-slider .card-image {
+    height: 130px;
+    width: 130px;
+  }
+  .custom-slider .button {
+    font-size: 18px;
+    padding: 5px 15px;
+  }
+}
+
+/* Box-Sizing for All Elements */
+* {
+  box-sizing: border-box;
+}
+
+.custom-slider .swiper-slide:last-child {
+  margin-right: 0 !important; /* Pastikan tidak ada margin pada slide terakhir */
+}

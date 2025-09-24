@@ -1,0 +1,8 @@
+{
+    "require": {
+        "picqer/php-barcode-generator": "^3.2",
+        "endroid/qr-code": "^6.0",
+        "midtrans/midtrans-php": "^2.6",
+        "phpoffice/phpspreadsheet": "^3.6"
+    }
+}
